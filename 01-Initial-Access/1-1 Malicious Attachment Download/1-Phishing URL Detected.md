@@ -27,12 +27,12 @@
          <tr>
       <td>C2 IP Address domain</td>
       <td>a[.]pomf[.]cat</td>
-      <td>Dynamic analysis in Any.run showed the PDF attempts to contact C2 infrastrucuture </td>
+      <td>Dynamic analysis in Any.run showed the PDF attempts to contact C2 infrastructure </td>
     </tr>
      <tr>
       <td>C2 IP Address </td>
       <td>69[.]39[.]225[.]3</td>
-      <td>Dynamic analysis in Any.run showed the PDF attempts to contact C2 infrastrucuture </td>
+      <td>Dynamic analysis in Any.run showed the PDF attempts to contact C2 infrastructure </td>
     </tr>
     </tbody>
 </table>
